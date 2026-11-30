@@ -17,7 +17,7 @@ Prove your backups can actually be restored — in measured hours, not in 'the b
 
 **Agensi:** https://agensi.io/skills/restoreproof-backup-recoverability-gate.
 
-**GitHub:** no public repo for this skill yet. A local staging folder exists under `github-repos-to-push/<slug>/` with a README and sample output, but it has not been published to GitHub — do not link a repo URL that returns 404.
+**GitHub:** https://github.com/VIKRAM-1318/restoreproof-backup-recoverability-gate
 
 ## Who this is for
 
