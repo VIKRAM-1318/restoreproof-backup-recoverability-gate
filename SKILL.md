@@ -2,7 +2,7 @@ name: "RestoreProof — Backup Recoverability Gate"
 version: 1.1.0
 description: Converts backup claims into tested restore evidence, dependency-aware recovery sequences, and measured RTO/RPO compliance.
 license: MIT
-compatibility: Claude Code, Cursor, and tool-using agents with filesystem and read-only environment access.
+compatibility: Compatible workspace runners with filesystem and read-only environment access.
 metadata:
   category: devops-cloud
   tags: [devops-cloud, security]
@@ -48,7 +48,7 @@ The restore completed without manual intervention, the restored data passed its 
 
 ## How to run it
 
-1. Load this SKILL.md in your agent (Claude Code, Cursor, or any tool-using agent with file access).
+1. Load this `SKILL.md` in your workspace runner or automation client with file access.
 2. Supply the inputs listed under "Sample input" above, using your own real data.
 3. The agent runs the workflow in the sections below, in order, and records evidence as it goes.
 4. Read the verdict first (PASS / CONDITIONAL / BLOCKED / UNKNOWN), then the findings table, then the fixes.
@@ -62,8 +62,8 @@ The restore completed without manual intervention, the restored data passed its 
 
 ## How this rework changed the skill
 
-- Senior rework (see CHANGELOG.md and REWORK-NOTES.md): a plain-English one-line promise, a named buyer, a concrete fictional sample input, and an explicit limits section were added at the top.
-- The core workflow below is unchanged from the live version — same mission, same steps, same verdicts, same slug, same slug.
+- Senior rework (see `CHANGELOG.md`): a plain-English one-line promise, a named buyer, a concrete fictional sample input, and an explicit limits section were added at the top.
+- The core workflow below is unchanged from the live version — same mission, same steps, same verdicts, and same slug.
 - No uses, reviews, or results are claimed. All sample numbers are fictional and labelled as such.
 
 ## Mission
