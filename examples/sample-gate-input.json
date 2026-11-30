@@ -1,0 +1,35 @@
+{
+  "system_name": "Orders Platform (Postgres + Analytics Warehouse)",
+  "operator_authorized": true,
+  "isolation_verified": true,
+  "backup_sets": [
+    {
+      "name": "Orders database (Postgres)",
+      "restore_tested": true,
+      "rto_target_minutes": 60,
+      "measured_rto_minutes": 52,
+      "rpo_target_minutes": 15,
+      "measured_rpo_minutes": 11,
+      "integrity_passed": true,
+      "app_validation_passed": true,
+      "test_overdue": true
+    },
+    {
+      "name": "Analytics warehouse snapshot",
+      "restore_tested": false,
+      "rto_target_minutes": 240,
+      "rpo_target_minutes": 60
+    },
+    {
+      "name": "Application config",
+      "restore_tested": true,
+      "rto_target_minutes": 15,
+      "measured_rto_minutes": 4,
+      "rpo_target_minutes": 5,
+      "measured_rpo_minutes": 0,
+      "integrity_passed": true,
+      "app_validation_passed": true,
+      "test_overdue": false
+    }
+  ]
+}
